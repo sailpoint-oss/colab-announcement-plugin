@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!DOCTYPE Plugin PUBLIC "sailpoint.dtd" "sailpoint.dtd">
-<Plugin displayName="Announcement" minSystemVersion="8.0" name="Announcement" rightRequired="" version="3.1">
+<Plugin displayName="Announcement" minSystemVersion="9.0" name="Announcement" rightRequired="" version="3.2">
   <Attributes>
     <Map>
       <entry key="minUpgradableVersion" value="3.0"/>
@@ -14,12 +14,12 @@
       <entry key="settings">
         <value>
           <List>
-            <Setting dataType="string" name="announcement" defaultValue="SailPoint will be on scheduled maintenance on 12/05/2024 from 6 PM to 11 PM for more details &lt;a href='https://www.google.com' target='_blank'>Check here&lt;/a>"/>
+            <Setting dataType="string" name="announcement" defaultValue="SailPoint will be on scheduled maintenance on 31/12/2026 from 6 PM to 11 PM for more details &lt;a href='https://www.sailpoint.com' target='_blank' style='color: #10A2CE;' onmouseover='this.style.color=&quot;black&quot;' onmouseout='this.style.color=&quot;#10A2CE&quot;'>Check here&lt;/a>"/>
             <Setting dataType="string" name="cssContent" defaultValue="color: black;font-size: 12px;font-weight: bold;position: absolute;"/>
             <Setting dataType="boolean" name="showInHome" defaultValue="true"/>
             <Setting dataType="string" name="animation" defaultValue="Right To Left"/>
             <Setting dataType="boolean" name="fading" defaultValue="false"/>
-            <Setting dataType="boolean" name="pause" defaultValue="false"/>
+            <Setting dataType="boolean" name="pause" defaultValue="true"/>
           </List>
         </value>
       </entry>
